@@ -1,0 +1,953 @@
+# Language: uk
+
+date-time-format: "dd-MM-yyyy HH:mm:ss"
+
+shop-type-admin-regular: "Крамниця адміністрації"
+shop-type-selling: "Крамниця продажів"
+shop-type-buying: "Крамниця скупки"
+shop-type-trading: "Крамниця торгівлі"
+shop-type-book: "Крамниця книг"
+
+shop-type-desc-admin-regular: "має необмежений запас"
+shop-type-desc-selling: "продає предмети гравцям"
+shop-type-desc-buying: "купує предмети у гравців"
+shop-type-desc-trading: "обмінює предмети з гравцями"
+shop-type-desc-book: "продає копії книг"
+
+shop-object-type-entity: "{type}"
+shop-object-type-sign: "табличка"
+shop-object-type-hanging-sign: "підвісна табличка"
+shop-object-type-npc: "НІП"
+
+selected-shop-type: "&aОбраний тип крамниці: &6{type} &7({description})"
+selected-shop-object-type: "&aОбраний тип крамаря: &6{type}"
+
+creation-item-selected: |-
+  &aСтворення крамниці:
+  &e  Не наводьтеся на блоки. Далі:{shopTypeSelection}{objectTypeSelection}
+  &e  ПКМ на контейнер для вибору.
+  &e  Далі ПКМ на блок для розміщення крамаря.
+
+creation-item-shop-type-selection: "\n&e  ЛКМ/ПКМ для вибору типу крамниці."
+creation-item-object-type-selection: "\n&e  Крастися + ЛКМ/ПКМ для вибору типу крамаря."
+
+state-enabled: "&2Увімкнено"
+state-disabled: "&4Вимкнено"
+
+editor-title: "Редагування крамниці"
+
+button-previous-page: "&6<- Попередня сторінка ({prev_page} з {max_page})"
+button-previous-page-lore: []
+button-next-page: "&6Наступна сторінка ({next_page} з {max_page}) ->"
+button-next-page-lore: []
+button-current-page: "&6Сторінка {page} з {max_page}"
+button-current-page-lore: []
+
+button-shop-open: "&aЗакрити крамницю"
+button-shop-open-lore:
+- "Тимчасово закриває крамницю."
+- "Наразі: &2Відкрито"
+- "&2Гравці можуть користуватися."
+button-shop-closed: "&aВідкрити крамницю"
+button-shop-closed-lore:
+- "Знову відкриває крамницю."
+- "Наразі: &4Закрито"
+- "&4Гравці не можуть користуватися."
+button-name: "&aВказати назву крамниці"
+button-name-lore:
+- Дозволяє вам назвати
+- вашого крамаря
+button-equipment: "&aСпорядження"
+button-equipment-lore:
+- "Призначити спорядження."
+- "Примітка: Не всі моби підтримують"
+- "однакові слоти для спорядження."
+button-move: "&aПереміщення крамаря"
+button-move-lore:
+- Дозволяє вам перемістити
+- вашого крамаря
+button-members: "&aУчасники крамниці"
+button-members-lore:
+- "Керувати учасниками крамниці."
+- "Наразі: &e{memberCount}"
+button-containers: "&aКонтейнери крамниці"
+button-containers-lore:
+- "Керувати контейнерами крамниці."
+- "Наразі: &e{containerCount}"
+button-trade-notifications: "&aСповіщення про торгівлю"
+button-trade-notifications-lore:
+- "Перемикає сповіщення про торгівлю"
+- "для цього крамаря увімкнено/вимкнено."
+- "Наразі: {state}"
+button-delete: "&4Видалити"
+button-delete-lore:
+- Закриває та видаляє
+- цього крамаря
+button-restore-for-hire: "&4Виставити на оренду"
+button-restore-for-hire-lore:
+- Видаляє цю крамницю з вашого списку
+- та знову пропонує його в користування
+
+button-sign-variant: "&aОбрати варіант таблички"
+button-sign-variant-lore:
+- "Змінює для таблички"
+- "тип деревини"
+button-sign-glowing-text: "&aПеремкнути підсвічування тексту"
+button-sign-glowing-text-lore:
+- "Перемикання підсвічування тексту"
+- "вмикає або вимикає"
+button-baby: "&aПеремкнути дитячий варіант"
+button-baby-lore:
+- "Перемикання моба між"
+- "дитячим та дорослим варіантом"
+button-sitting: "&aПеремкнути позу сидіння"
+button-sitting-lore:
+- "Переминня пози"
+- "сидіння моба"
+button-cat-variant: "&aОбрати варіант кота"
+button-cat-variant-lore:
+- "Зміна вигляду кота"
+button-rabbit-variant: "&aОбрати варіант кроля"
+button-rabbit-variant-lore:
+- "Зміна вигляду кроля"
+button-collar-color: "&aОбрати колір комірця"
+button-collar-color-lore:
+- "Зміна кольору"
+- "комірця моба"
+button-wolf-angry: "&aПеремкнути агресію вовка"
+button-wolf-angry-lore:
+- "Перемикання стану"
+- "агресії вовка"
+button-carrying-chest: "&aПеремкнути транспортну скриню"
+button-carrying-chest-lore:
+- "Перемикання наявності"
+- "транспортної скрині"
+button-horse-color: "&aОбрати колір коняки"
+button-horse-color-lore:
+- "Зміна кольору"
+- "коняки"
+button-horse-style: "&aОбрати стиль коняки"
+button-horse-style-lore:
+- "Зміна візерунку"
+- "шерсті коняки"
+button-horse-armor: "&aОбрати броню коняки"
+button-horse-armor-lore:
+- "Зміна броні"
+- "коняки"
+button-llama-variant: "&aОбрати варіант лами"
+button-llama-variant-lore:
+- "Зміна вигляду коняки"
+button-llama-carpet-color: "&aКолір килиму лами"
+button-llama-carpet-color-lore:
+- "Зміна кольору"
+- "килиму лами"
+button-creeper-charged: "&aПеремкнути заряджання"
+button-creeper-charged-lore:
+- "Перемикання стану"
+- "заряджання кріпера"
+button-fox-variant: "&aОбрати варіант лисиці"
+button-fox-variant-lore:
+- "Зміна вигляду лисиці"
+button-fox-crouching: "&aПеремкнути позу сидіння"
+button-fox-crouching-lore:
+- "Перемикання пози"
+- "сидіння лисиці"
+button-fox-sleeping: "&aПеремкнути позу сну"
+button-fox-sleeping-lore:
+- "Перемикання пози"
+- "сну лисиці"
+button-cow-variant: "&aОбрати варіант корови"
+button-cow-variant-lore:
+- "Зміна вигляду корови"
+button-mooshroom-variant: "&aОбрати варіант грибної корови"
+button-mooshroom-variant-lore:
+- "Зміна вигляду"
+- "грибної корови"
+button-panda-variant: "&aОбрати варіант панди"
+button-panda-variant-lore:
+- "Зміна вигляду панди"
+button-parrot-variant: "&aОбрати варіант папуги"
+button-parrot-variant-lore:
+- "Зміна вигляду папуги"
+button-pig-variant: "&aОбрати варіант свині"
+button-pig-variant-lore:
+- "Зміна вигляду свині"
+button-chicken-variant: "&aОбрати варіант куриці"
+button-chicken-variant-lore:
+- "Зміна вигляду куриці"
+button-sheep-color: "&aОбрати колір вівці"
+button-sheep-color-lore:
+- "Зміна кольору"
+- "шерсті вівці"
+button-sheep-sheared: "&aПеремкнути стрижку вівці"
+button-sheep-sheared-lore:
+- "Перемикання стану"
+- "стрижки вівці"
+button-villager-profession: "&aОбрати професію селянина"
+button-villager-profession-lore:
+- "Зміна професії"
+- "селянина"
+button-villager-variant: "&aОбрати варіант селянина"
+button-villager-variant-lore:
+- "Зміна вигляду"
+- "селянина"
+button-villager-level: "&aОбрати колір значка селянина"
+button-villager-level-lore:
+- "Зміна кольору"
+- "значка селянина"
+button-zombie-villager-profession: "&aОбрати професію селянина"
+button-zombie-villager-profession-lore:
+- "Зміна професії"
+- "зомбі селянина"
+button-slime-size: "&aОбрати розмір слиза"
+button-slime-size-lore:
+- "Зміна розміру слиза."
+- "Наразі розмір: &e{size}"
+button-magma-cube-size: "&aОбрати розмір магма слиза"
+button-magma-cube-size-lore:
+- "Зміна розміру магма слиза."
+- "Наразі розмір: &e{size}"
+button-sulfur-cube-size: "&aОбрати розмір сірчатого куба"
+button-sulfur-cube-size-lore:
+- "Зміна розміру сірчатого куба."
+- "Наразі розмір: &e{size}"
+button-snowman-pumpkin-head: "&aПеремкнути гарбузову голову"
+button-snowman-pumpkin-head-lore:
+- "Перемикання гарбузової"
+- "голови сніговика"
+button-shulker-color: "&aОбрати колір шалкера"
+button-shulker-color-lore:
+- "Зміна кольору"
+- "шалкера"
+button-axolotl-variant: "&aОбрати варіант аксолотля"
+button-axolotl-variant-lore:
+- "Зміна вигляду аксолотля"
+button-glow-squid-dark: "&aПеремкнути сяяння"
+button-glow-squid-dark-lore:
+- "Перемикання сяяння спута"
+- "увімкнення і вимкнення"
+button-goat-screaming: "&aПеремкнути крик кози"
+button-goat-screaming-lore:
+- "Перемикання між нормальною"
+- "та кричущою козою"
+button-goat-left-horn: "&aПеремкнути лівий ріг"
+button-goat-left-horn-lore:
+- "Перемикання лівого"
+- "рогу кози"
+button-goat-right-horn: "&aПеремкнути правий ріг"
+button-goat-right-horn-lore:
+- "Перемикання правого"
+- "рогу кози"
+button-tropical-fish-pattern: "&aОбрати варіант"
+button-tropical-fish-pattern-lore:
+- "Зміна форми та візерунку"
+- "тропічної риби."
+- "Наразі: &e{pattern}"
+button-tropical-fish-body-color: "&aОбрати колір тіла"
+button-tropical-fish-body-color-lore:
+- "Зміна кольору тіла"
+- "тропічної риби"
+button-tropical-fish-pattern-color: "&aОбрати колір візерунку"
+button-tropical-fish-pattern-color-lore:
+- "Зміна кольору візерунку"
+- "тропічної риби"
+button-puffer-fish-puff-state: "&aОбрати стан надування"
+button-puffer-fish-puff-state-lore:
+- "Зміна стану надування"
+- "скелезуба."
+- "Наразі: &e{puffState}"
+button-salmon-variant: "&aОбрати варіант"
+button-salmon-variant-lore:
+- "Зміна розміру"
+- "лосося."
+button-frog-variant: "&aОбрати варіант жаби"
+button-frog-variant-lore:
+- "Зміна вигляду жаби"
+button-wolf-variant: "&aОбрати варіант вовка"
+button-wolf-variant-lore:
+- "Зміна вигляду вовка"
+button-saddle: "&aПеремкнути сідло"
+button-saddle-lore:
+- "Перемикання сідла моба"
+button-copper-golem-weather-state: "&aОбрати рівень окислення"
+button-copper-golem-weather-state-lore:
+- "Зміна рівня окислення"
+- "мідного голема"
+button-armor-stand-base-plate: "&aПеремкнути опорну пластину"
+button-armor-stand-base-plate-lore:
+- "Перемикання опорної пластини"
+- "стійки для броні"
+button-armor-stand-show-arms: "&aПеремкнути руки"
+button-armor-stand-show-arms-lore:
+- "Перемикання рук"
+- "стійки для броні"
+button-armor-stand-small: "&aПеремкнути розмір"
+button-armor-stand-small-lore:
+- "Перемикання розміру"
+- "стійки для броні"
+button-mannequin-main-hand: "&aПеремкнути головну руку"
+button-mannequin-main-hand-lore:
+- "Перемикання головної руки"
+- "манекена"
+button-mannequin-pose: "&aПеремкнути позу"
+button-mannequin-pose-lore:
+- "Перемикання пози"
+- "манекена"
+button-mannequin-profile: "&aЗмінити скін"
+button-mannequin-profile-lore:
+- "Зміна скіну"
+- "манекена"
+button-nautilus-armor: "&aОбрати броню"
+button-nautilus-armor-lore:
+- "Зміна броні"
+- "навтилуса"
+button-zombie-nautilus-variant: "&aОбрати варіант"
+button-zombie-nautilus-variant-lore:
+- "Зміна  вигляду"
+- "зомбі навтилуса."
+button-end-crystal-bottom-slab: "&aОбрати нижню плиту"
+button-end-crystal-bottom-slab-lore:
+- "Перемикання нижньої плити"
+- "кристалу енду"
+
+mannequin-enter-profile: |-
+  &aБудь ласка, введіть у чаті ім’я або ідентифікатор гравця, профіль якого ви хочете застосувати до манекена.
+  &a  Введіть тире (-) щоб очистити поточний профіль.
+  &a  Введіть знак оклику (!) щоб зберегти поточний профіль.
+mannequin-enter-profile-canceled: "&7Скасовано: Профіль манекена не було змінено."
+mannequin-profile-set: "&aПрофіль манекена встановлено на '&e{profileName}&a'!"
+mannequin-profile-cleared: "&aПрофіль манекена було очищено!"
+mannequin-profile-invalid: "&cНе вдалося завантажити профіль для '&e{input}&c'!"
+
+equipment-editor-title: "Редактор спорядження"
+equipment-slot-lore:
+- "Розмістіть предмет для спорядження."
+- "ПКМ для очищення"
+- "слоту спорядження."
+
+equipment-slot-mainhand: "&aОсновна рука"
+equipment-slot-offhand: "&aІнша рука"
+equipment-slot-feet: "&aСтупні"
+equipment-slot-legs: "&aНоги"
+equipment-slot-chest: "&aНагруддя"
+equipment-slot-head: "&aГолова"
+equipment-slot-body: "&aТіло"
+equipment-slot-saddle: "&aСідло"
+
+shop-members-editor-title: "Учасники крамниці"
+
+shop-member-title: "{memberName}"
+shop-member-lore:
+- "Рівень доступу: &e{accessLevel}"
+- "{accessLevelDescription}"
+- "ЛКМ/ПКМ для"
+- "зміни рівня доступу."
+- "Крастися + натискання для видалення."
+
+button-add-shop-member: "&aДодати нового учасника"
+button-add-shop-member-lore: []
+
+enter-new-shop-member: |-
+  &aВведіть ім'я або ідентифікатор гравця, якому ви хочете надати доступ до магазину.
+  &a  Їхній рівень доступу можна налаштувати пізніше в редакторі.
+  &a  Введіть знак оклику (!) для скасування.
+cannot-add-shop-member-already-owner: "&7Гравець &e{player_name}&7 вже є власником крамниці!"
+cannot-add-shop-member-already-member: "&7Гравець &e{player_name}&7 вже є учасником крамниці!"
+shop-member-added: "&aУчасника крамниці додано: &e{member_name}"
+
+cannot-edit-shop-member-self: "&7Ви не можете редагувати себе як учасника власної крамниці!"
+cannot-edit-shop-member-no-longer-a-member: "&7Гравець більше не учасник крамниці!"
+your-shop-membership-has-changed: "&7Ваш статус учасника крамниці змінився!"
+
+confirmation-ui-remove-shop-member-title: "&cВидалити учасника крамниці?"
+confirmation-ui-remove-shop-member-lore:
+- "Це призведе до втрати {member_name}"
+- "доступу цієї крамниці!"
+
+shop-member-removed: "&aУчасника крамниці видалено: &e{member_name}"
+
+player-shop-access-level-none: "Без доступу"
+player-shop-access-level-container: "Контейнер"
+player-shop-access-level-edit: "Редагування"
+player-shop-access-level-full: "Повний доступ"
+
+player-shop-access-level-description-none: "Без доступу."
+player-shop-access-level-description-container: "Доступ до контейнера крамниці."
+player-shop-access-level-description-edit: "Доступ до контейнера\nта редагування крамниці."
+player-shop-access-level-description-full: "Всі права редагування,\nвключно з учасниками\nта видаленням крамниці."
+
+shop-container-type-stock: "Товар"
+shop-container-type-earnings: "Прибуток"
+shop-container-type-stock-and-earnings: "Товар та Прибуток"
+
+shop-container-type-description-stock: "Крамниця бере товар\nз цього контейнера."
+shop-container-type-description-earnings: "Крамниця вносить свій\nприбуток до цього контейнера."
+shop-container-type-description-stock-and-earnings: "Крамниця бере товар\nта кладе прибуток\nдо цього контейнера."
+
+shop-containers-editor-title: "Контейнери крамниці"
+
+shop-container-title: "&aКонтейнер крамниці"
+shop-container-none-lore:
+- "&4Контейнерів немає."
+shop-container-lore:
+- "Розташування: &e{container_world}, {container_x}, {container_y}, {container_z}"
+- "{container_state}"
+- "Тип: &e{container_type}"
+- "{container_type_description}"
+- "{container_action_change_type}"
+- "{container_action_open}"
+- "{container_action_remove}"
+single-shop-container-lore:
+- "Розташування: &e{container_world}, {container_x}, {container_y}, {container_z}"
+- "{container_state}"
+- "{container_action_open}"
+
+shop-container-action-change-type: "ЛКМ/ПКМ для зміни типу."
+shop-container-action-open: "Крастися + ПКМ для відкривання."
+single-shop-container-action-open: "Натисніть для відкривання інвентарю."
+shop-container-action-remove: "Крастися + ЛКМ для видалення."
+
+shop-container-state-missing: "Стан: &4Відсутній"
+shop-container-state-double-chest: "Стан: &eПодвійна скриня"
+
+button-add-shop-container: "&aДодати контейнер"
+button-add-shop-container-lore: []
+
+shop-container-missing: "&7Контейнер наразі відсутній."
+click-shop-container-to-add: "&aБудь ласка, ПКМ на контейнер для додавання його до крамниці.\n  &aЛКМ для скасування."
+container-selection-aborted: "&7Вибір контейнера скасовано."
+shop-container-added: "&aДодано контейнер: &e{container_x}, {container_y}, {container_z}"
+shop-container-removed: "&aВидалено контейнер: &e{container_x}, {container_y}, {container_z}"
+
+confirmation-ui-remove-shop-container-title: "&cВидалити контейнер?"
+confirmation-ui-remove-shop-container-lore:
+- "Ви збираєтеся видалити"
+- "контейнер &e({container_x}, {container_y}, {container_z})."
+
+admin-sign-shop-line1: "&2[КРАМНИЦЯ]"
+admin-sign-shop-line2: "&7{shopName}"
+admin-sign-shop-line3: ""
+admin-sign-shop-line4: "&eЛКМ!"
+
+player-sign-shop-line1: "&2[КРАМНИЦЯ]"
+player-sign-shop-line2: "&7{shopName}"
+player-sign-shop-line3: "&7{owner}"
+player-sign-shop-line4: "&eЛКМ!"
+
+for-hire-title: "Для оренди"
+button-hire: "&aОренда"
+button-hire-lore:
+- Орендувати цього крамаря
+
+trading-title-prefix: "&2"
+trading-title-default: "Крамар"
+
+must-target-block: "&7Щоб розмістити крамаря, потрібно дивитися на блок."
+missing-spawn-location: "&7Для цього типу крамниці необхідно вказати місце появи."
+spawn-block-not-empty: "&7Місце появи має бути порожнім."
+cannot-spawn-midair: "&7Обраний об'єкт крамниці не можна розмістити в повітрі."
+invalid-spawn-block-face: "&7Крамаря не можна розмістити на цій стороні блоку."
+mob-cannot-spawn-on-peaceful-difficulty: "&7Обраний тип моба не може з'явитися тут на мирній складності."
+restricted-area: "&7У цій зоні не можна розмістити крамаря."
+location-already-in-use: "&7Цю локацію вже використовує інший крамар."
+end-crystal-disabled-in-the-end: "&7Крамниці кристалу енду не можуть бути розміщені в енді."
+cannot-spawn: "&7Крамар не може з’явитися тут."
+
+container-selected: "&aКонтейнер обрано! ПКМ на блок для розміщення вашого крамаря."
+unsupported-container: "&7Цей тип контейнера не може бути використаним для крамниці."
+must-select-container: "&7Вам потібен ПКМ на контейнер перед розміщенням вашого крамаря."
+must-target-container: "&7Вам слід дивитися на контейнер для розміщення цього типу крамниці."
+invalid-container: "&7Обраний блок не є допустимим контейнером!"
+container-too-far-away: "&7Контейнер крамаря занадто далеко!"
+container-not-placed: "&7Вам слід обрати нещодавно розміщений вами контейнер!"
+container-already-in-use: "&7Інший крамар вже використовує обраний контейнер!"
+no-container-access: "&7Ви не маєте доступу до обраного контейнера!"
+too-many-shops: "&7Ви вже досягли максимальної кількості крамниць, якими можете володіти!"
+
+type-new-name: "&aБудь ласка, введіть нову назву крамниці в чаті.\n  &aВведіть тире (-) для видалення поточної назви."
+name-set: "&aНазву крамниці встановлено на '&e{name}&a'!"
+name-has-not-changed: "&aНазва крамниці не змінилася."
+name-invalid: "&cНедопустима назва крамниці: '&e{name}&c'"
+nameplate-prefix: "&2"
+
+click-new-shop-location: "&aБудь ласка, клацніть ПКМ на нову позицію крамниці.\n  &aЛКМ для скасування."
+shopkeeper-moved: "&aКрамаря переміщено!"
+shopkeeper-move-aborted: "&7Переміщення крамаря скасовано."
+
+shop-type-disabled: "&7Тип крамниці '&6{type}&7' вимкнено."
+shop-object-type-disabled: "&7Тип об’єкта крамниці '&6{type}&7' вимкнено."
+
+must-target-shop: "&7Вам потрібно націлитися на крамаря."
+must-target-admin-shop: "&7Вам потрібно націлитися на крамаря адміністрації."
+must-target-player-shop: "&7Вам потрібно націлитися на крамаря гравця."
+target-entity-is-no-shop: "&7Обрана сутність не є крамарем."
+target-shop-is-no-admin-shop: "&7Обраний крамар не є крамарем адміністрації."
+target-shop-is-no-player-shop: "&7Обраний крамар не є крамарем гравця."
+unused-container: "&7Жоден крамар не використовує цей контейнер."
+missing-access-level: "&7У вас немає необхідного рівня доступу!"
+owner-set: "&aНовий власник тепер &e{owner}"
+shop-received: "&aТепер ви є власником крамниці &e{shopName} &r&aза координатами &e({location})&a."
+shop-creation-items-given: "&aГравець &e{player}&a отримав &e{amount}&a предмет(ів) створення крамниці!"
+shop-creation-items-received: "&aВи отримали &e{amount}&a предмет(ів) створення крамниці!"
+unknown-currency: "&cНевідома валюта: '&e{currency}&c'"
+currency-items-given: "&aГравець &e{player}&a отримав &6{amount}x&a вартістю пропозиції '&e{currency}&a'!"
+currency-items-received: "&aВи отримали &6{amount}x&a вартістю пропозиції '&e{currency}&a'!"
+must-hold-item-in-main-hand: "&7Ви повинні тримати предмет у основній руці."
+currency-item-set-to-main-hand-item: "&aПредмет ціни '&e{currencyId}&a' було встановлено на &eпредмет у основній руці&a!"
+items-updated: "&aОновлено &e{count}&a предмет(ів)!"
+unknown-book-author: "Невідомо"
+
+trade-perm-set: "&aДозвіл крамниці на торгівлю встановлено на '&e{perm}&a'!"
+trade-perm-removed: "&aДозвіл крамниці на торгівлю '&e{perm}&a' було видалено!"
+trade-perm-view: "&aПоточний дозвіл крамниці на торгівлю зараз '&e{perm}&a'."
+
+traded-command-set: "&aКоманду при торгівлі цим предметом встановлено на '&e{command}&a'!"
+traded-command-removed: "&aКоманду при торгівлі цим предметом було видалено!"
+traded-command-view: "&aПоточною командою при торгівлі цим предметом є '&e{command}&a'."
+traded-command-view-unset: "&aДля цього предмета не призначено команду при торгівлі."
+
+zombie-villager-curing-disabled: "&7Лікування зомбі жителів вимкнено."
+must-hold-hire-item: "&7Ви повинні тримати необхідний предмет для оренди в руці."
+set-for-hire: "&aЦього крамаря тепер можна орендувати."
+set-not-for-hire: "&aЦього крамаря вже не можна орендувати."
+hired: "&aВи орендували цього крамаря!"
+missing-hire-perm: "&7У вас немає дозволу орендувати крамарів."
+cannot-hire: "&7Вам не по кишені орендувати цього крамаря."
+cannot-hire-shop-type: "&7У вас немає дозволу для оренди такого типу крамаря."
+villager-for-hire: "&aСелянин зголосився працювати крамарем в обмін на &6{costs}x {hire-item}&a."
+
+missing-trade-perm: "&7У вас немає дозволу на здійснення торгівлі з цією крамницею."
+missing-custom-trade-perm: "&7У вас немає дозволу на здійснення торгівлі з цією крамницею."
+shop-currently-closed: "&7Ця крамниця наразі зачинена. Спробуйте пізніше!"
+cannot-trade-shop-for-hire: "&7З цією крамницею не можна торгувати, оскільки вона здається в оренду."
+cannot-trade-no-offers: "&7Наразі у цій крамниці немає пропозицій. Спробуйте пізніше!"
+no-offers-open-editor-description: "&eВи можете редагувати цю крамницю, клацнувши на ній ПКМ, поки крадетеся."
+cannot-trade-with-own-shop: "&7Ви не можете торгувати з власною крамницею."
+cannot-trade-while-member-online: "&7Ви не можете торгувати, поки учасник цієї крамниці ('&e{member}&7') в мережі."
+cannot-trade-unexpected-trade: "&7Торгівля скасована: Товари, якими торгують, не відповідають очікуванням цього крамаря."
+cannot-trade-items-not-strictly-matching: "&7Торгівля скасована: Пропоновані товари не повністю відповідають необхідним товарам."
+cannot-trade-insufficient-storage-space: "&7Торгівля скасована: У цій крамниці недостатньо місця для зберігання."
+cannot-trade-insufficient-currency: "&7Торгівля скасована: У цій крамниці недостатньо коштів."
+cannot-trade-insufficient-stock: "&7Торгівля скасована: У цій крамниці недостатньо товару, що продається."
+cannot-trade-insufficient-writable-books: "&7Торгівля скасована: У цьому книгарі немає книг, на яких можна писати, щоб переписати цю книгу."
+
+trade-notification-one-item: "&7Торгівля: &e{player}&7 [&6{item1Amount}x &a{item1}&7] \u279e [&6{resultItemAmount}x &a{resultItem}&7] {shop}{trade_count}"
+trade-notification-two-items: "&7Торгівля: &e{player}&7 [&6{item1Amount}x &a{item1}&7] [&6{item2Amount}x &a{item2}&7] \u279e [&6{resultItemAmount}x &a{resultItem}&7] {shop}{trade_count}"
+buy-notification-one-item: "&7Торгівля: &e{player}&7 [&6{item1Amount}x &a{item1}&7] \u279e [&6{resultItemAmount}x &a{resultItem}&7] {shop}{trade_count}"
+buy-notification-two-items: "&7Торгівля: &e{player}&7 [&6{item1Amount}x &a{item1}&7] [&6{item2Amount}x &a{item2}&7] \u279e [&6{resultItemAmount}x &a{resultItem}&7] {shop}{trade_count}"
+trade-notification-player-shop: "&e{shop_owner_name}"
+trade-notification-named-player-shop: "&e{shop_owner_name}"
+trade-notification-admin-shop: "&eКрамниця адміністрації"
+trade-notification-named-admin-shop: '&e"{shop_name}"'
+trade-notification-trade-count: "&7 (&6{count}x&7)"
+
+owner-trade-notification-one-item: "&e{player}&7 купує &6{resultItemAmount}x &a{resultItem}&7 в {shop}{trade_count}"
+owner-trade-notification-two-items: "&e{player}&7 купує &6{resultItemAmount}x &a{resultItem}&7 в {shop}{trade_count}"
+owner-buy-notification-one-item: "&e{player}&7 продає &6{item1Amount}x &a{item1}&7 до {shop}{trade_count}"
+owner-buy-notification-two-items: "&e{player}&7 продає &6{item1Amount}x &a{item1}&7 та &6{item2Amount}x &a{item2}&7 до {shop}{trade_count}"
+owner-trade-notification-shop: "одній з ваших крамниць"
+owner-trade-notification-named-shop: 'вашій крамниці &e"{shop_name}"'
+owner-buy-notification-shop: "одній з ваших крамниць"
+owner-buy-notification-named-shop: 'вашій крамниці &e"{shop_name}"'
+owner-trade-notification-trade-count: "&7 (&6{count}x&7)"
+
+disable-trade-notifications-hint: "&7Ви можете вимкнути сповіщення про торгівлю за допомогою команди &e{command}"
+disable-trade-notifications-hint-command: "/shopkeeper notify trades"
+trade-notifications-disabled: "&aПід час цієї ігрової сесії ви більше не отримуватимете повідомлень про торгівлю."
+trade-notifications-enabled: "&aВідтепер ви знову будете отримувати сповіщення про торгівлю."
+
+shopkeeper-created: "&aКрамаря створено: &6{type} &7({description})\n{setupDesc}"
+
+shop-setup-desc-selling: |-
+  &e  Додайте до контейнера товари, які хочете продати, далі
+  &e  натисніть Крастися + ПКМ на крамницю для налаштування цін.
+shop-setup-desc-buying: |-
+  &e  Додайте по одиниці кожного товару, який хочете придбати, до свого контейнера,
+  &e  далі натисніть Крастися + ПКМ на крамницю для налаштування цін.
+shop-setup-desc-trading: |-
+  &e  Додайте до контейнера товари, які хочете продати, далі
+  &e  натисніть Крастися + ПКМ на крамницю для налаштування цін.
+shop-setup-desc-book: |-
+  &e  Покладіть у контейнер написані та записні книги, далі
+  &e  натисніть Крастися + ПКМ на крамницю для налаштування цін.
+shop-setup-desc-admin-regular: |-
+  &e  натисніть Крастися + ПКМ на крамницю для зміни торгів.
+
+trade-setup-desc-header: '&6{shopType}'
+trade-setup-desc-admin-regular:
+- Має необмежений товарний запас.
+- Покладіть предмети зі свого інвентарю.
+- 'Верхній ряд: Отримувані предмети'
+- 'Нижні ряди: Предмети ціни'
+trade-setup-desc-selling:
+- Продає предмети гравцям.
+- Покладіть товари для продажу до контейнера.
+- ЛКМ/ПКМ для налаштування кількості.
+- 'Верхній ряд: Товари, що продаються'
+- 'Нижні ряди: Предмети ціни'
+trade-setup-desc-buying:
+- Купує предмети у гравців.
+- Вставте по одному предмету кожного товару,
+- що хочете купити та достатньо коштів
+- до контейнера.
+- ЛКМ/ПКМ для налаштування кількості.
+- 'Верхній ряд: Предмети ціни'
+- 'Нижній ряд: Товари, що купуються'
+trade-setup-desc-trading:
+- Торгує предметами з гравцями.
+- Візьміть предмет зі свого інвентарю, а потім
+- натисніть на слот, для його розміщення.
+- ЛКМ/ПКМ для налаштування кількості.
+- 'Верхній ряд: Отримувані предмети'
+- 'Нижні ряди: Предмети ціни'
+trade-setup-desc-book:
+- Продає копії книги.
+- Вставте написані та записні книги
+- у контейнер.
+- ЛКМ/ПКМ для налаштування цін.
+- 'Верхній ряд: Книги, що продаються'
+- 'Нижні ряди: Предмети ціни'
+
+selling-shop.empty-trade.result-item: "&dПредмет продажу"
+selling-shop.empty-trade.result-item-lore:
+- "Товар, який ви хочете продати."
+- "Додайте предмети до контейнера крамниці."
+- "ЛКМ/ПКМ для налаштування кількості."
+selling-shop.empty-trade.item1: "&dПредмет купівлі"
+selling-shop.empty-trade.item1-lore:
+- "Товар, який ви хочете придбати."
+- "ЛКМ/ПКМ для налаштування кількості."
+selling-shop.empty-trade.item2: "&dПредмет купівлі 2"
+selling-shop.empty-trade.item2-lore:
+- "Другий товар, який ви хочете придбати."
+- "ЛКМ/ПКМ для налаштування кількості."
+selling-shop.empty-item1: "&dПредмет купівлі"
+selling-shop.empty-item1-lore:
+- "Товар, який ви хочете придбати."
+- "ЛКМ/ПКМ для налаштування кількості."
+selling-shop.empty-item2: "&dПредмет купівлі 2"
+selling-shop.empty-item2-lore:
+- "Другий товар, який ви хочете придбати."
+- "ЛКМ/ПКМ для налаштування кількості."
+
+buying-shop.empty-trade.result-item: "&dПредмет продажу"
+buying-shop.empty-trade.result-item-lore:
+- "Товар, який ви хочете продати."
+- "ЛКМ/ПКМ для налаштування кількості."
+buying-shop.empty-trade.item1: "&dПредмет купівлі"
+buying-shop.empty-trade.item1-lore:
+- "Товар, який ви хочете придбати."
+- "Додайте предмети до контейнера крамниці."
+- "ЛКМ/ПКМ для налаштування кількості."
+buying-shop.empty-result-item: "&dПредмет продажу"
+buying-shop.empty-result-item-lore:
+- "Товар, який ви хочете продати."
+- "ЛКМ/ПКМ для налаштування кількості."
+
+trading-shop.empty-trade.result-item: "&dПредмет продажу"
+trading-shop.empty-trade.result-item-lore:
+- "Товар, який ви хочете продати."
+- "Додайте предмети до контейнера крамниці,"
+- "або розмістіть предмет з інвентарю."
+- "ЛКМ/ПКМ для налаштування кількості."
+trading-shop.empty-trade.item1: "&dПредмет купівлі"
+trading-shop.empty-trade.item1-lore:
+- "Товар, який ви хочете придбати."
+- "Розмістіть предмет з вашого інвентарю."
+- "ЛКМ/ПКМ для налаштування кількості."
+trading-shop.empty-trade.item2: "&dПредмет купівлі 2"
+trading-shop.empty-trade.item2-lore:
+- "Другий товар, який ви хочете придбати."
+- "Розмістіть предмет з вашого інвентарю."
+- "ЛКМ/ПКМ для налаштування кількості."
+trading-shop.empty-result-item: "&dПредмет продажу"
+trading-shop.empty-result-item-lore:
+- "Товар, який ви хочете продати."
+- "Розмістіть предмет з вашого інвентарю."
+- "ЛКМ/ПКМ для налаштування кількості."
+trading-shop.empty-item1: "&dПредмет купівлі"
+trading-shop.empty-item1-lore:
+- "Товар, який ви хочете придбати."
+- "Розмістіть предмет з вашого інвентарю."
+- "ЛКМ/ПКМ для налаштування кількості."
+trading-shop.empty-item2: "&dПредмет купівлі 2"
+trading-shop.empty-item2-lore:
+- "Другий товар, який ви хочете придбати."
+- "Розмістіть предмет з вашого інвентарю."
+- "ЛКМ/ПКМ для налаштування кількості."
+
+book-shop.empty-trade.result-item: "&dПредмет продажу"
+book-shop.empty-trade.result-item-lore:
+- "Товар, який ви хочете продати."
+- "Додайте написані книги до контейнера крамниці."
+book-shop.empty-trade.item1: "&dПредмет купівлі"
+book-shop.empty-trade.item1-lore:
+- "Товар, який ви хочете придбати."
+- "ЛКМ/ПКМ для налаштування кількості."
+book-shop.empty-trade.item2: "&dПредмет купівлі 2"
+book-shop.empty-trade.item2-lore:
+- "Другий товар, який ви хочете придбати."
+- "ЛКМ/ПКМ для налаштування кількості."
+book-shop.empty-item1: "&dПредмет купівлі"
+book-shop.empty-item1-lore:
+- "Товар, який ви хочете придбати."
+- "ЛКМ/ПКМ для налаштування кількості."
+book-shop.empty-item2: "&dПредмет купівлі 2"
+book-shop.empty-item2-lore:
+- "Другий товар, який ви хочете придбати."
+- "ЛКМ/ПКМ для налаштування кількості."
+
+shop-information-header: "&6Деталі"
+shop-information:
+- "ID: &e{shop_id}"
+- "Унікальний ID: &e{shop_uuid}"
+- "Назва: &e{shop_name}"
+- "Тип: &e{shop_type}"
+- "Об’єкт: &e{shop_object_type}"
+- "Розташування: &e{shop_location}"
+player-shop-information:
+- "Власник: &e{shop_owner_name} &8({shop_owner_uuid})"
+
+missing-edit-villagers-perm: "&7У вас немає дозволу на редагування селянина."
+missing-edit-wandering-traders-perm: "&7У вас немає дозволу на редагування мандрівних торговців."
+must-target-entity: "&7Вам потрібно навестися на сутність."
+must-target-villager: "&7Вам потрібно навестися на селянина."
+target-entity-is-no-villager: "&7Обрана сутність не є звичайним селянином."
+villager-no-longer-exists: "&7Цього селянина більше не існує."
+
+villager-editor-title: "&2Редактор селянина: &e{villagerName}"
+villager-editor-description-header: "&6Редактор селянина"
+villager-editor-description:
+- 'Верхній ряд: Отримувані предмети'
+- 'Нижні ряди: Предмети ціни'
+- 'Відредаговані торти мають нескінченні'
+- 'використання та відсутність нагород досвіду.'
+
+villager-editor-information-header: "&6Деталі"
+villager-editor-information:
+- "ID: &e{entity_id}"
+- "Унікальний ID: &e{entity_uuid}"
+- "Назва: &e{entity_name}"
+- "Розташування: &e{entity_location}"
+
+button-delete-villager: "&4Видалити"
+button-delete-villager-lore:
+- Видаляє селянина
+button-name-villager: "&aНазвати селянина"
+button-name-villager-lore:
+- "Дозволяє перейменувати"
+- "селянина"
+button-villager-inventory: "&aПереглянути інвентар селянина"
+button-villager-inventory-lore:
+- Дозволяє переглянути копію
+- інвентаря селянина
+button-mob-ai: "&aПеремкнути ШІ моба"
+button-mob-ai-lore:
+- "Перемикання моба ШІ"
+button-invulnerability: "&aПеремкнути невразливість"
+button-invulnerability-lore:
+- "Перемикання моба"
+- "невразливості."
+- "Гравці у режимі креатива"
+- "все одно можуть нашкодити мобу."
+
+villager-inventory-title: "Інвентар селянина (копія)"
+set-villager-xp: "&aВстановлено досвід селянина на &e{xp}"
+no-villager-trades-changed: "&aЖодних торгів не змінено."
+villager-trades-changed: "&e{changedTrades}&a торгів було змінено."
+
+type-new-villager-name: "&aБудь ласка, напишіть ім'я селянина в чаті.\n  &aВведіть тире (-) щоб видалити ім’я."
+villager-name-set: "&aІм'я селянина було встановлено!"
+villager-name-invalid: "&aЦе ім’я недопустиме!"
+
+no-shops-found: "&7Жодних крамниць не знайдено."
+
+teleport-virtual-shopkeeper: "&7Неможливо телепортуватися до віртуального крамаря!"
+teleport-shopkeeper-world-not-loaded: "&7Неможливо телепортуватися до крамаря у незавантаженому світі!"
+teleport-no-safe-location-found: "&7Не вдалося знайти безпечне місце для телепортації!"
+teleport-failed: "&7Телепортація не вдалася!"
+teleport-success: "&aГравця '&e{player}&a' телепортовано до крамаря '&e{shop}&a'!"
+
+list-admin-shops-header: "&9Наразі є &e{shopsCount} &9адміністративних крамниць: &e(Сторінка {page} з {maxPage})"
+list-all-shops-header: "&9Наразі є &e{shopsCount} &9крамниць загалом: &e(Сторінка {page} з {maxPage})"
+list-player-shops-header: "&9Гравець '&e{player}&9' має &e{shopsCount} &9крамниць: &e(Сторінка {page} з {maxPage})"
+list-shops-entry: "  &e{shopId}) &7{shopName} &r&8за координатами &7({location})&8, тип: &7{shopType}&8, об’єкт: &7{objectType}{expiration}"
+list-shops-entry-expiration: "&8, термін дії: {timeLeft}"
+
+list-expiring-shops-header: "&9Гравець '&e{player}&9' має &e{shopsCount} &9крамниць, термін дії яких незабаром закінчується:"
+no-expiring-shops: "&9Гравець '&e{player}&9' не має крамниць, термін дії яких незабаром закінчується."
+
+shop-expiration-notification-header: "&eТермін дії деяких ваших крамниць незабаром закінчиться:"
+shop-expiration-notification-entry: "  &e{shopId}) &7{shopName} &r&8за координатами &7({location})&8, дійсно протягом {timeLeft}"
+shop-expiration-notification-more: "  &7Та &e{count}&7 крамниця(-і)."
+shop-expiration-notification-hint: "&7Використовуйте &e/shopkeeper expiration&7 для переліку ваших крамниць, термін дії яких закінчується."
+shop-expired: "&7У вашої крамниці {shopName} &7за координатами &7({location})&7 закінчився термін дії!"
+shop-expiration-info: "&7Термін дії цієї крамниці закінчиться через {timeLeft}&7."
+
+shop-removed: "&aКрамаря було видалено."
+shop-already-removed: "&7Крамаря вже видалено."
+shop-no-longer-exists: "&7Цього крамаря більше не існує."
+shop-removal-cancelled: "&cПлагін завадив видаленню крамаря."
+
+cannot-delete-hired-shop: "&7Ви не можете видалити орендовану крамницю."
+cannot-move-hired-shop: "&7Ви не можете перемістити орендовану крамницю."
+shop-restored-for-hire: "&aЦю крамницю тепер знову можна орендувати."
+shop-already-for-hire: "&7Цю крамницю вже виставлено на оренду."
+set-not-for-hire-to-delete-hint: "&7Для видалення цієї крамниці: Використовуйте &e/shopkeeper setNotForHire&7 спочатку."
+cannot-interact-shop-container: "&7Ви не можете взаємодіяти з цим контейнером крамниці."
+cannot-break-shop-container: "&7Ви не можете руйнувати контейнер крамниці іншого гравця."
+cannot-break-hired-shop-container: "&7Не можна ламати контейнер, який належить орендованій крамниці."
+cannot-place-block-near-shop-container: "&7Ви не можете розмістити цей блок поруч із контейнером крамниці іншого гравця."
+cannot-place-block-near-hired-shop-container: "&7Ви не можете розмістити цей блок поруч із контейнером орендованої крамниці."
+
+shops-already-removed: "&e{shopsCount}&7 крамниць вже було видалено."
+shop-removals-cancelled: "&cПлагіни завадили видаленню &e{shopsCount}&c крамниць."
+hired-shops-not-removed: "&e{shopsCount}&7 орендованих крамниць не було видалено."
+admin-shops-removed: "&e{shopsCount} &aадміністративних крамниць було видалено."
+shops-of-player-removed: "&e{shopsCount} &aкрамниць гравця '&e{player}&a' було видалено."
+player-shops-removed: "&e{shopsCount} &aкрамниць гравця було видалено."
+
+confirm-remove-shop: "&cВи збираєтеся безповоротно видалити вказаного крамаря!"
+confirm-remove-all-admin-shops: "&cВи збираєтеся безповоротно видалити всі адміністративні крамниці (&6{shopsCount}&c)!"
+confirm-remove-all-own-shops: "&cВи збираєтеся безповоротно видалити всі свої крамниці (&6{shopsCount}&c)!"
+confirm-remove-all-shops-of-player: "&cВи збираєтеся безповоротно видалити всі крамниці гравця &6{player}&c (&6{shopsCount}&c)!"
+confirm-remove-all-player-shops: "&cВи збираєтеся безповоротно видалити всі крамниці всіх гравців (&6{shopsCount}&c)!"
+
+confirm-replace-all-shops-with-vanilla-villagers: |-
+  &cВи збираєтеся безповоротно видалити всі крамниці (&6{shopsCount}&c) та замінити їх звичайними селянами без ШІ!
+  Перш ніж продовжувати, рекомендуємо створити резервну копію даних вашого світу та даних про крамарів.
+all-shops-replaced-with-vanilla-villagers: |-
+  &e{adminShopsCount}&a адміністративних крамниць та &e{playerShopsCount}&a крамниць гравців було замінено звичайними селянами!
+  &e{skippedShopsCount}&a крамниць було пропущено.
+
+confirmation-required: "&7Будь ласка, підтвердьте цю дію, ввівши &6/shopkeepers confirm"
+confirmation-expired: "&cТермін дії підтвердження закінчився."
+nothing-to-confirm: "&cНаразі немає що підтвердити."
+
+confirmation-ui-delete-shop-title: "&cДійсно видалити цю крамницю?"
+confirmation-ui-delete-shop-confirm-lore:
+- "Це безповоротно"
+- "видалить цю крамницю!"
+
+confirmation-ui-restore-shop-for-hire-title: "&cДійсно виставити цю крамницю на оренду?"
+confirmation-ui-restore-shop-for-hire-confirm-lore:
+- "Це призведе до видалення крамниці"
+- "від вас та запропонує"
+- "знову для оренди!"
+
+confirmation-ui-delete-villager-title: "&cДійсно видалити цього селянина?"
+confirmation-ui-delete-villager-confirm-lore:
+- "Це безповоротно"
+- "видалить цього селянина!"
+villager-removed: "&aСелянина було видалено."
+
+confirmation-ui-confirm: "&2Підтвердити"
+confirmation-ui-cancel: "&4Скасувати"
+confirmation-ui-cancel-lore:
+- "Це призведе до припинення"
+- "поточної дії."
+confirmation-ui-aborted: "&7Підтвердження скасовано."
+
+text-input-aborted: "&7Введення тексту скасовано."
+
+snapshot-list-header: "&9Крамниця &e{shop_id} &9має &e{snapshotsCount} &9знімків: &e(Сторінка {page} з {maxPage})"
+snapshot-list-entry: "  &e{id}) &2{name}&8 (&7{timestamp}&8)"
+invalid-snapshot-id: "&cНедійсний ID знімку: &e{argument}"
+invalid-snapshot-name: "&cНе знайдено знімка з такою назвою '&e{argument}&c'."
+snapshot-name-too-long: "&cНазва знімка може містити не більше ніж &e{maxLength}&c символів: &e{name}"
+snapshot-name-invalid: "&cНеправильна назва знімка: &e{name}"
+snapshot-name-already-exists: "&cЗ такою назвою вже існує інший знімок: &e{name}"
+snapshot-created: "&aСтворено новий знімок: &e({id}) &2{name} &8(&7{timestamp}&8)"
+confirm-remove-snapshot: "&cВи збираєтеся безповоротно видалити вказаний знімок!"
+confirm-remove-all-snapshots: "&cВи збираєтеся безповоротно видалити всі знімки вказаного крамаря (&6{snapshotsCount}&c)!"
+action-aborted-snapshots-changed: "&cДія скасована! За цей час знімки змінилися. Спробуйте ще раз."
+snapshot-removed: "&aЗнімок видалено: &e({id}) &2{name} &8(&7{timestamp}&8)"
+snapshot-removed-all: "&aВсі &e{snapshotsCount} &aзнімки крамниці &e{shop_id}&a було видалено."
+snapshot-restore-failed: "&cНе вдалося відновити знімок: &e({id}) &2{name} &8(&7{timestamp}&8)"
+snapshot-restored: "&aЗнімок відновлено: &e({id}) &2{name} &8(&7{timestamp}&8)"
+
+history-header: "&9Торги {players}&9 з {shops}&9: &e{tradesCount} &e(Сторінка {page} з {maxPage})"
+history-header-all-players: "&eвсі гравці"
+history-header-specific-player: "&e{player}"
+history-header-all-shops: "&eвсі крамниці"
+history-header-admin-shops: "всі &eадміністративні крамниці"
+history-header-player-shops: "всі &eкрамниці гравців"
+history-header-all-owned-shops: "крамниці, що належать &e{owner}"
+history-header-specific-shop: 'крамниця &e"{shop}"'
+history-header-specific-owned-shop: 'крамниця &e"{shop}"&9, що належить &e{owner}'
+
+history-disabled: "&7Історія торгів вимкнена."
+history-no-trades-found: "&7Торгів не знайдено."
+
+history-entry-one-item: "  &f{index}) &e{player}&7 [&6{item1Amount}x &a{item1}&7] \u279e [&6{resultItemAmount}x &a{resultItem}&7] {shop}{trade_count} &7(&f{timeAgo} тому&7)"
+history-entry-two-items: "  &f{index}) &e{player}&7 [&6{item1Amount}x &a{item1}&7] [&6{item2Amount}x &a{item2}&7] \u279e [&6{resultItemAmount}x &a{resultItem}&7] {shop}{trade_count} &7(&f{timeAgo} тому&7)"
+history-entry-player-shop: "&e{owner}"
+history-entry-admin-shop: "&eАдміністративна крамниця"
+history-entry-trade-count: "&7 (&6{count}x&7)"
+
+no-permission: "&cУ вас немає дозволу на цю дію."
+command-create-no-permission: |-
+  &cУ вас немає дозволу на цю дію.
+  &eЯкщо ви хочете створити крамницю гравця, скористайтеся предметом створення крамниці.
+
+command-unknown: "&cНевідома команда '&e{command}&c'!"
+command-argument-unexpected: "&cНесподіваний аргумент '&e{argument}&c'."
+command-argument-requires-player: "&cАргумент '&e{argumentFormat}&c' вимагає виконання гравцем команди."
+command-argument-missing: "&cВідсутній аргумент '&e{argumentFormat}&c'."
+command-argument-invalid: "&cНеправильний аргумент '&e{argument}&c'."
+command-player-argument-missing: "&cНе вказано гравця для '&e{argumentFormat}&c'."
+command-player-argument-invalid: "&cНе знайдено гравця для '&e{argument}&c'."
+command-shop-type-argument-invalid: "&cНевідомий тип крамниці '&e{argument}&c'."
+command-shop-type-argument-no-admin-shop: "&cТип крамниці '&e{argument}&c' не є адміністративною крамницею."
+command-shop-type-argument-no-player-shop: "&cТип крамниці '&e{argument}&c' не є крамницею гравця."
+command-shop-object-type-argument-invalid: "&cНевідомий тип об’єкта крамниці '&e{argument}&c'."
+command-shopkeeper-argument-invalid: "&cНе знайдено крамарів для '&e{argument}&c'."
+command-shopkeeper-argument-no-admin-shop: "&cКрамар '&e{argument}&c' не є адміністративним крамарем."
+command-shopkeeper-argument-no-player-shop: "&cКрамар '&e{argument}&c' не є крамарем гравця."
+command-shopkeeper-argument-no-access: "&cУ вас немає доступу до крамаря '&e{argument}&c'."
+command-entity-argument-no-villager: "&cСутність '&e{argument}&c' не є звичайним селянином."
+
+ambiguous-player-name: "&cІснує кілька гравців з ім'ям '&e{name}&c'!"
+ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
+ambiguous-player-name-more: "&c  - ...."
+
+ambiguous-shopkeeper-name: "&cІснує кілька крамарів з цією назвою '&e{name}&c'!"
+ambiguous-shopkeeper-name-entry: "&c  - &e{id})&c '&e{name}&r&c' (&6{uuid}&c)"
+ambiguous-shopkeeper-name-more: "&c  - ...."
+
+ambiguous-target-shopkeeper: "&cДекілька крамарів було обрано!"
+ambiguous-target-shopkeeper-entry: "&c  - &e{id})&c '&e{name}&r&c' (&6{uuid}&c)"
+ambiguous-target-shopkeeper-more: "&c  - ...."
+
+command-help-title: "&9***** &8[&6Shopkeepers v{version}&8] &9*****"
+command-help-usage-format: "&e{usage}"
+command-help-description-format: "&8 - &3{description}"
+
+command-description-shopkeeper: "Створює крамаря."
+command-description-help: "Відображає цю сторінку довідки."
+command-description-reload: "Перезавантажує цей плагін."
+command-description-debug: "Вмикає та вимикає режим налагодження."
+command-description-notify: "Вмикає або вимикає сповіщення про торгівлю."
+command-description-list: "Відображає список усіх крамниць певного гравця або усіх адміністративних крамниць."
+command-description-history: "Відображає історію торгів."
+command-description-remove: "Видаляє певну крамницю."
+command-description-remove-all: "Видаляє всі крамниці певного гравця, всіх гравців або всі адміністративні крамниці."
+command-description-give: "Надає вказаному гравцеві предмет(и) для створення крамниці."
+command-description-give-currency: "Надає валютні предмет(и) вказаному гравцеві."
+command-description-set-currency: "Змінює валютний предмет на той, що є в руці."
+command-description-update-items: "Оновлення сторонніх предметів (якщо вони це підтримують)."
+command-description-remote: "Відкриває крамницю дистанційно (За бажанням: Для іншого гравця)."
+command-description-remote-edit: "Дистанційно редагує крамницю."
+command-description-transfer: "Передає право власності на крамницю."
+command-description-teleport: "Телепортація до крамниці."
+command-description-settradeperm: "Встановлює, видаляє (-) або відображає (?) дозвіл на торгівлю."
+command-description-settradedcommand: "Встановлює, видаляє (-) або відображає (?) команду при торгівлі для предмета в руці."
+command-description-setforhire: "Пропонує одну з ваших крамниць в оренду."
+command-description-setnotforhire: "Припиняє пропонувати одну з ваших крамниць в оренду."
+command-description-expiration: "Відображає список крамниць гравця, термін дії яких незабаром закінчиться."
+command-description-snapshot-list: "Відображає список знімків крамниці."
+command-description-snapshot-create: "Створює новий знімок крамниці."
+command-description-snapshot-remove: "Видаляє певний знімок або всі знімки крамниці."
+command-description-snapshot-restore: "Відновлює певний знімок крамниці."
+command-description-edit-villager: "Відкриває редактор для обраного селянина."
+command-description-replace-all-with-vanilla-villagers: "Замінює всіх крамарів на звичайних селян без ШІ."
