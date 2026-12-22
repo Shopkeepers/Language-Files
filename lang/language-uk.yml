@@ -710,7 +710,6 @@ player-shop-information:
 
 missing-edit-villagers-perm: "&7У вас немає дозволу на редагування селянина."
 missing-edit-wandering-traders-perm: "&7У вас немає дозволу на редагування мандрівних торговців."
-must-target-entity: "&7Вам потрібно навестися на сутність."
 must-target-villager: "&7Вам потрібно навестися на селянина."
 target-entity-is-no-villager: "&7Обрана сутність не є звичайним селянином."
 villager-no-longer-exists: "&7Цього селянина більше не існує."
@@ -841,13 +840,6 @@ confirmation-ui-delete-villager-confirm-lore:
 - "видалить цього селянина!"
 villager-removed: "&aСелянина було видалено."
 
-confirmation-ui-confirm: "&2Підтвердити"
-confirmation-ui-cancel: "&4Скасувати"
-confirmation-ui-cancel-lore:
-- "Це призведе до припинення"
-- "поточної дії."
-confirmation-ui-aborted: "&7Підтвердження скасовано."
-
 text-input-aborted: "&7Введення тексту скасовано."
 
 snapshot-list-header: "&9Крамниця &e{shop_id} &9має &e{snapshotsCount} &9знімків: &e(Сторінка {page} з {maxPage})"
@@ -885,18 +877,10 @@ history-entry-player-shop: "&e{owner}"
 history-entry-admin-shop: "&eАдміністративна крамниця"
 history-entry-trade-count: "&7 (&6{count}x&7)"
 
-no-permission: "&cУ вас немає дозволу на цю дію."
 command-create-no-permission: |-
   &cУ вас немає дозволу на цю дію.
   &eЯкщо ви хочете створити крамницю гравця, скористайтеся предметом створення крамниці.
 
-command-unknown: "&cНевідома команда '&e{command}&c'!"
-command-argument-unexpected: "&cНесподіваний аргумент '&e{argument}&c'."
-command-argument-requires-player: "&cАргумент '&e{argumentFormat}&c' вимагає виконання гравцем команди."
-command-argument-missing: "&cВідсутній аргумент '&e{argumentFormat}&c'."
-command-argument-invalid: "&cНеправильний аргумент '&e{argument}&c'."
-command-player-argument-missing: "&cНе вказано гравця для '&e{argumentFormat}&c'."
-command-player-argument-invalid: "&cНе знайдено гравця для '&e{argument}&c'."
 command-shop-type-argument-invalid: "&cНевідомий тип крамниці '&e{argument}&c'."
 command-shop-type-argument-no-admin-shop: "&cТип крамниці '&e{argument}&c' не є адміністративною крамницею."
 command-shop-type-argument-no-player-shop: "&cТип крамниці '&e{argument}&c' не є крамницею гравця."
@@ -906,10 +890,6 @@ command-shopkeeper-argument-no-admin-shop: "&cКрамар '&e{argument}&c' не
 command-shopkeeper-argument-no-player-shop: "&cКрамар '&e{argument}&c' не є крамарем гравця."
 command-shopkeeper-argument-no-access: "&cУ вас немає доступу до крамаря '&e{argument}&c'."
 command-entity-argument-no-villager: "&cСутність '&e{argument}&c' не є звичайним селянином."
-
-ambiguous-player-name: "&cІснує кілька гравців з ім'ям '&e{name}&c'!"
-ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
-ambiguous-player-name-more: "&c  - ...."
 
 ambiguous-shopkeeper-name: "&cІснує кілька крамарів з цією назвою '&e{name}&c'!"
 ambiguous-shopkeeper-name-entry: "&c  - &e{id})&c '&e{name}&r&c' (&6{uuid}&c)"
@@ -951,3 +931,26 @@ command-description-snapshot-remove: "Видаляє певний знімок �
 command-description-snapshot-restore: "Відновлює певний знімок крамниці."
 command-description-edit-villager: "Відкриває редактор для обраного селянина."
 command-description-replace-all-with-vanilla-villagers: "Замінює всіх крамарів на звичайних селян без ШІ."
+
+no-permission: "&cУ вас немає дозволу на цю дію."
+must-target-entity: "&7Вам потрібно навестися на сутність."
+
+command-unknown: "&cНевідома команда '&e{command}&c'!"
+command-argument-unexpected: "&cНесподіваний аргумент '&e{argument}&c'."
+command-argument-requires-player: "&cАргумент '&e{argumentFormat}&c' вимагає виконання гравцем команди."
+command-argument-missing: "&cВідсутній аргумент '&e{argumentFormat}&c'."
+command-argument-invalid: "&cНеправильний аргумент '&e{argument}&c'."
+command-player-argument-missing: "&cНе вказано гравця для '&e{argumentFormat}&c'."
+command-player-argument-invalid: "&cНе знайдено гравця для '&e{argument}&c'."
+command-help-click-hover: "&7Натисніть, щоб вставити '{command}' у чат."
+
+ambiguous-player-name: "&cІснує кілька гравців з ім'ям '&e{name}&c'!"
+ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
+ambiguous-player-name-more: "&c  - ...."
+
+confirmation-ui-confirm: "&2Підтвердити"
+confirmation-ui-cancel: "&4Скасувати"
+confirmation-ui-cancel-lore:
+- "Це призведе до припинення"
+- "поточної дії."
+confirmation-ui-aborted: "&7Підтвердження скасовано."

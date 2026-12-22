@@ -701,7 +701,6 @@ player-shop-information:
 
 missing-edit-villagers-perm: "&7У вас нет прав на редактирование жителей."
 missing-edit-wandering-traders-perm: "&7У вас нет прав на редактирование странствующих торговцев."
-must-target-entity: "&7Вы должны целиться в сущность."
 must-target-villager: "&7Вы должны целиться в жителя."
 target-entity-is-no-villager: "&7Целевая сущность не является обычным жителем."
 villager-no-longer-exists: "&7Житель больше не существует."
@@ -829,13 +828,6 @@ confirmation-ui-delete-villager-confirm-lore:
 - "Это навсегда удалит этого крестьянина!"
 villager-removed: "&aКрестьянин удален."
 
-confirmation-ui-confirm: "&2Подтвердить"
-confirmation-ui-cancel: "&4Отмена"
-confirmation-ui-cancel-lore:
-- "Текущее действие"
-- "будет отменено."
-confirmation-ui-aborted: "&7Подтверждение отменено."
-
 text-input-aborted: "&7Ввод текста отменен."
 
 snapshot-list-header: "&9Магазин &e{shop_id} &9содержит &e{snapshotsCount} &9снапшотов: &e(Страница {page} из {maxPage})"
@@ -873,18 +865,10 @@ history-entry-player-shop: "&e{owner}"
 history-entry-admin-shop: "&eАдминский магазин"
 history-entry-trade-count: "&7 (&6{count}x&7)"
 
-no-permission: "&cУ вас нет прав для выполнения этой операции."
 command-create-no-permission: |-
   &cУ вас нет разрешения это делать.
   &eЕсли вы пытаетесь создать магазин игрока, используйте предмет для создания магазина.
 
-command-unknown: "&cНеизвестная команда '&e{command}&c'!"
-command-argument-unexpected: "&cПредоставлен неожиданный аргумент: '&e{argument}&c'."
-command-argument-requires-player: "&cДля параметра '&e{argumentFormat}&c' требуется ввод от лица игрока."
-command-argument-missing: "&cОтсутствует необходимый параметр '&e{argumentFormat}&c'."
-command-argument-invalid: "&cНекорректный аргумент: '&e{argument}&c'."
-command-player-argument-missing: "&cИгрок не указан для параметра '&e{argumentFormat}&c'."
-command-player-argument-invalid: "&cИгрок с именем '&e{argument}&c' не найден."
 command-shop-type-argument-invalid: "&cНеизвестный тип магазина '&e{argument}&c'."
 command-shop-type-argument-no-admin-shop: "&cТип магазина '&e{argument}&c' не является админским магазином."
 command-shop-type-argument-no-player-shop: "&cТип магазина '&e{argument}&c' не принадлежит игроку."
@@ -894,10 +878,6 @@ command-shopkeeper-argument-no-admin-shop: "&cДанный торговец ('&e
 command-shopkeeper-argument-no-player-shop: "&cДанный торговец ('&e{argument}&c') не принадлежит игроку."
 command-shopkeeper-argument-no-access: "&cУ вас нет доступа к торговцу '&e{argument}&c'."
 command-entity-argument-no-villager: "&cСущность '&e{argument}&c' не является обычным жителем."
-
-ambiguous-player-name: "&cДля имени '&e{name}&c' обнаружено несколько совпадений!"
-ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
-ambiguous-player-name-more: "&c  - ...."
 
 ambiguous-shopkeeper-name: "&cДля имени '&e{name}&c' обнаружено несколько торговцев!"
 ambiguous-shopkeeper-name-entry: "&c  - &e{id})&c '&e{name}&r&c' (&6{uuid}&c)"
@@ -939,3 +919,26 @@ command-description-snapshot-remove: "Удаляет конкретный или
 command-description-snapshot-restore: "Восстанавливает указанный снапшот магазина."
 command-description-edit-villager: "Открывает редактор жителя (для целевого NPC)."
 command-description-replace-all-with-vanilla-villagers: "Заменяет всех торговцев на обычных жителей без ИИ."
+
+no-permission: "&cУ вас нет прав для выполнения этой операции."
+must-target-entity: "&7Вы должны целиться в сущность."
+
+command-unknown: "&cНеизвестная команда '&e{command}&c'!"
+command-argument-unexpected: "&cПредоставлен неожиданный аргумент: '&e{argument}&c'."
+command-argument-requires-player: "&cДля параметра '&e{argumentFormat}&c' требуется ввод от лица игрока."
+command-argument-missing: "&cОтсутствует необходимый параметр '&e{argumentFormat}&c'."
+command-argument-invalid: "&cНекорректный аргумент: '&e{argument}&c'."
+command-player-argument-missing: "&cИгрок не указан для параметра '&e{argumentFormat}&c'."
+command-player-argument-invalid: "&cИгрок с именем '&e{argument}&c' не найден."
+command-help-click-hover: "&7Нажмите, чтобы вставить '{command}' в чат."
+
+ambiguous-player-name: "&cДля имени '&e{name}&c' обнаружено несколько совпадений!"
+ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
+ambiguous-player-name-more: "&c  - ...."
+
+confirmation-ui-confirm: "&2Подтвердить"
+confirmation-ui-cancel: "&4Отмена"
+confirmation-ui-cancel-lore:
+- "Текущее действие"
+- "будет отменено."
+confirmation-ui-aborted: "&7Подтверждение отменено."

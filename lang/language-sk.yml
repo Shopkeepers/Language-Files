@@ -125,9 +125,6 @@ button-horse-color-lore:
 button-horse-style: "&aVzor koňa"
 button-horse-style-lore:
 - "Zmení vzor srsti koňa"
-button-saddle: "&aSedlo"
-button-saddle-lore:
-- "Zmení nosenie sedla"
 button-horse-armor: "&aKonské brnenie"
 button-horse-armor-lore:
 - "Zmení brnenie koňa"
@@ -682,7 +679,6 @@ player-shop-information:
 
 missing-edit-villagers-perm: "&7Nemáš povolenie upravovať osadníkov."
 missing-edit-wandering-traders-perm: "&7Nemáš povolenie upravovať potulných obchodníkov."
-must-target-entity: "&7Musíš zamieriť na entitu."
 must-target-villager: "&7Musíš zamieriť na osadníka."
 target-entity-is-no-villager: "&7Zameraná entita nie je obyčajný osadník."
 villager-no-longer-exists: "&7Tento osadník už neexistuje."
@@ -722,7 +718,6 @@ button-invulnerability-lore:
 - "tvora. Hráči v režime tvorivej"
 - "hry mu však môžu spôsobiť zranenie."
 
-
 villager-inventory-title: "Inventár osadníka (kópia)"
 set-villager-xp: "&aNastaví XP osadníka na &e{xp}"
 no-villager-trades-changed: "&aŽiadne obchody neboli zmenené."
@@ -743,7 +738,7 @@ teleport-success: "&Hráč '&e{player}&a' bol teleportovaný k obchodníkovi '&e
 list-admin-shops-header: "&9Existuje &e{shopsCount} &9admin obchodov: &e(Strana {page} z {maxPage})"
 list-all-shops-header: "&9Existuje &e{shopsCount} &9obchodov celkom: &e(Strana {page} z {maxPage})"
 list-player-shops-header: "&9Hráč '&e{player}&9' má &e{shopsCount} &9obchodov: &e(Strana {page} z {maxPage})"
-list-shops-entry: "  &e{shopId}) &7{shopName}&r&8na &7({location})&8, typ: &7{shopType}&8, objekt: &7{objectType}"
+list-shops-entry: "  &e{shopId}) &7{shopName}&r&8na &7({location})&8, typ: &7{shopType}&8, objekt: &7{objectType}{expiration}"
 list-shops-entry-expiration: "&8, expiruje o: {timeLeft}"
 
 list-expiring-shops-header: "&Hráč '&e{player}&9' má &e{shopsCount} &9, ktoré čoskoro expirujú:"
@@ -813,13 +808,6 @@ confirmation-ui-delete-villager-confirm-lore:
 - "odstráni tohto osadníka!"
 villager-removed: "&aOsadník bol odstránený."
 
-confirmation-ui-confirm: "&2Potvrdiť"
-confirmation-ui-cancel: "&4Zrušiť"
-confirmation-ui-cancel-lore:
-- "Toto zruší"
-- "aktuálny príkaz."
-confirmation-ui-aborted: "&7Potvrdenie zrušené."
-
 snapshot-list-header: "&9Obchod &e{shop_id} &9má &e{snapshotsCount} &9snímok: &e(Srana {page} z {maxPage})"
 text-input-aborted: "&7Textový vstup prerušený."
 snapshot-list-entry: "  &e{id}) &2{name}&8 (&7{timestamp}&8)"
@@ -856,20 +844,12 @@ history-entry-player-shop: "&e{owner}"
 history-entry-admin-shop: "&eAdmin obchod"
 history-entry-trade-count: "&7 (&6{count}x&7)"
 
-no-permission: "&cNa toto nemáš povolenie."
 command-create-no-permission: |-
   &cNa toto nemáš povolenie.
   &eAk chceš vytvoriť obchod, použi predmet pre vytvorenie obchodu.
 
-command-unknown: "&cNeznámy príkaz '&e{command}&c'!"
-command-argument-unexpected: "&cNeočakávaný argument '&e{argument}&c'."
-command-argument-requires-player: "&cArgument '&e{argumentFormat}&c' vyžaduje, aby príkaz zadával hráč."
-command-argument-missing: "&cChýbajúci argument '&e{argumentFormat}&c'."
-command-argument-invalid: "&cNeplatný argument '&e{argument}&c'."
 command-shop-type-argument-no-admin-shop: "&cObchod typu '&e{argument}&c' nie je admin obchod."
 command-shop-type-argument-no-player-shop: "&cObchod typu '&e{argument}&c' nie je hráčsky obchod."
-command-player-argument-missing: "&cPre '&e{argumentFormat}&c' nebol zadaný žiadny hráč."
-command-player-argument-invalid: "&cPre '&e{argument}&c' nebol zadaný platný hráč."
 command-shop-type-argument-invalid: "&cNeznámy typ obchodu '&e{argument}&c'."
 command-shop-object-type-argument-invalid: "&cNeznámy typ objektu '&e{argument}&c'."
 command-shopkeeper-argument-invalid: "&cPre '&e{argument}&c' sa nenašiel obchodník."
@@ -877,10 +857,6 @@ command-shopkeeper-argument-no-admin-shop: "&cObchodník '&e{argument}&c' nie je
 command-shopkeeper-argument-no-player-shop: "&cObchodník '&e{argument}&c' nie je hráčsky obchodník."
 command-shopkeeper-argument-no-access: "&cNemáš prístup k obchodníkovi '&e{argument}&c'."
 command-entity-argument-no-villager: "&Entita '&e{argument}&c' nie je bežný osadník."
-
-ambiguous-player-name: "&cPre meno '&e{name}&c' existuje viacero zhôd!"
-ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
-ambiguous-player-name-more: "&c  - ...."
 
 ambiguous-shopkeeper-name: "&cPre meno '&e{name}&c' existuje viacero obchodníkov!"
 ambiguous-shopkeeper-name-entry: "&c  - &e{id})&c '&e{name}&r&c' (&6{uuid}&c)"
@@ -922,3 +898,26 @@ command-description-snapshot-remove: "Odstráni všetky, alebo danú snímku obc
 command-description-snapshot-restore: "Obnoví danú snímku obchodu."
 command-description-edit-villager: "Otvorí úpravy pre daného osadníka."
 command-description-replace-all-with-vanilla-villagers: "Vymeni všetkých predajcov za vanilla osadníkov bez AI."
+
+no-permission: "&cNa toto nemáš povolenie."
+must-target-entity: "&7Musíš zamieriť na entitu."
+
+command-unknown: "&cNeznámy príkaz '&e{command}&c'!"
+command-argument-unexpected: "&cNeočakávaný argument '&e{argument}&c'."
+command-argument-requires-player: "&cArgument '&e{argumentFormat}&c' vyžaduje, aby príkaz zadával hráč."
+command-argument-missing: "&cChýbajúci argument '&e{argumentFormat}&c'."
+command-argument-invalid: "&cNeplatný argument '&e{argument}&c'."
+command-player-argument-missing: "&cPre '&e{argumentFormat}&c' nebol zadaný žiadny hráč."
+command-player-argument-invalid: "&cPre '&e{argument}&c' nebol zadaný platný hráč."
+command-help-click-hover: "&7Klikni pre vloženie '{command}' do chatu."
+
+ambiguous-player-name: "&cPre meno '&e{name}&c' existuje viacero zhôd!"
+ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
+ambiguous-player-name-more: "&c  - ...."
+
+confirmation-ui-confirm: "&2Potvrdiť"
+confirmation-ui-cancel: "&4Zrušiť"
+confirmation-ui-cancel-lore:
+- "Toto zruší"
+- "aktuálny príkaz."
+confirmation-ui-aborted: "&7Potvrdenie zrušené."

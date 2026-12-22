@@ -707,7 +707,6 @@ player-shop-information:
 
 missing-edit-villagers-perm: "&7你没有权限编辑村民。"
 missing-edit-wandering-traders-perm: "&7你没有权限编辑流浪商人。"
-must-target-entity: "&7你必须以一个实体为目标。"
 must-target-villager: "&7你必须以一个村民为目标。"
 target-entity-is-no-villager: "&7目标实体不是普通村民。"
 villager-no-longer-exists: "&7村民不再存在。"
@@ -838,13 +837,6 @@ confirmation-ui-delete-villager-confirm-lore:
 - "移除这个村民！"
 villager-removed: "&a村民已被移除。"
 
-confirmation-ui-confirm: "&2确认"
-confirmation-ui-cancel: "&4取消"
-confirmation-ui-cancel-lore:
-- "这将中止"
-- "当前操作。"
-confirmation-ui-aborted: "&7确认已中止。"
-
 text-input-aborted: "&7文本输入已中止。"
 
 snapshot-list-header: "&9商店 &e{shop_id} &9有 &e{snapshotsCount} &9个快照: &e(第 {page} 页 共 {maxPage} 页)"
@@ -882,18 +874,10 @@ history-entry-player-shop: "&e{owner}"
 history-entry-admin-shop: "&e管理员商店"
 history-entry-trade-count: "&7 (&6{count}x&7)"
 
-no-permission: "&c你没有权限这样做。"
 command-create-no-permission: |-
   &c你没有权限这样做。
   &e如果你想创建一个玩家商店，请改用商店创建物品。
 
-command-unknown: "&c未知命令 '&e{command}&c'！"
-command-argument-unexpected: "&c意外的参数 '&e{argument}&c'。"
-command-argument-requires-player: "&c参数 '&e{argumentFormat}&c' 需要玩家执行命令。"
-command-argument-missing: "&c缺少参数 '&e{argumentFormat}&c'。"
-command-argument-invalid: "&c无效的参数 '&e{argument}&c'。"
-command-player-argument-missing: "&c未指定玩家参数 '&e{argumentFormat}&c'。"
-command-player-argument-invalid: "&c找不到玩家参数 '&e{argument}&c'。"
 command-shop-type-argument-invalid: "&c未知商店类型 '&e{argument}&c'。"
 command-shop-type-argument-no-admin-shop: "&c商店类型 '&e{argument}&c' 不是管理员商店。"
 command-shop-type-argument-no-player-shop: "&c商店类型 '&e{argument}&c' 不是玩家商店。"
@@ -903,10 +887,6 @@ command-shopkeeper-argument-no-admin-shop: "&c店主 '&e{argument}&c' 不是管�
 command-shopkeeper-argument-no-player-shop: "&c店主 '&e{argument}&c' 不是玩家店主。"
 command-shopkeeper-argument-no-access: "&c你没有访问店主 '&e{argument}&c' 的权限。"
 command-entity-argument-no-villager: "&c实体 '&e{argument}&c' 不是普通村民。"
-
-ambiguous-player-name: "&c有多个玩家使用名称 '&e{name}&c'！"
-ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
-ambiguous-player-name-more: "&c  - ...."
 
 ambiguous-shopkeeper-name: "&c有多个店主使用名称 '&e{name}&c'！"
 ambiguous-shopkeeper-name-entry: "&c  - &e{id})&c '&e{name}&r&c' (&6{uuid}&c)"
@@ -948,3 +928,26 @@ command-description-snapshot-remove: "移除商店的特定或所有快照。"
 command-description-snapshot-restore: "恢复特定商店快照。"
 command-description-edit-villager: "打开目标村民的编辑器。"
 command-description-replace-all-with-vanilla-villagers: "将所有店主替换为没有 AI 的原版村民。"
+
+no-permission: "&c你没有权限这样做。"
+must-target-entity: "&7你必须以一个实体为目标。"
+
+command-unknown: "&c未知命令 '&e{command}&c'！"
+command-argument-unexpected: "&c意外的参数 '&e{argument}&c'。"
+command-argument-requires-player: "&c参数 '&e{argumentFormat}&c' 需要玩家执行命令。"
+command-argument-missing: "&c缺少参数 '&e{argumentFormat}&c'。"
+command-argument-invalid: "&c无效的参数 '&e{argument}&c'。"
+command-player-argument-missing: "&c未指定玩家参数 '&e{argumentFormat}&c'。"
+command-player-argument-invalid: "&c找不到玩家参数 '&e{argument}&c'。"
+command-help-click-hover: "&7单击以将 '{command}' 插入聊天栏。"
+
+ambiguous-player-name: "&c有多个玩家使用名称 '&e{name}&c'！"
+ambiguous-player-name-entry: "&c  - '&e{name}&r&c' (&6{uuid}&c)"
+ambiguous-player-name-more: "&c  - ...."
+
+confirmation-ui-confirm: "&2确认"
+confirmation-ui-cancel: "&4取消"
+confirmation-ui-cancel-lore:
+- "这将中止"
+- "当前操作。"
+confirmation-ui-aborted: "&7确认已中止。"
