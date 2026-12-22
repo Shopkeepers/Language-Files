@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.29.0
+
+### New messages
+
+* `command-help-click-hover`
+
+### Other changes
+
+* Some messages have been moved to the end of the language files. Their contents have not changed.
+
 ## v2.28.0
 
 ### New messages
