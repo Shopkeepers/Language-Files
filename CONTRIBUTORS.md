@@ -2,6 +2,13 @@
 
 Thank you to everyone who has contributed to the language files in this repository!
 
+## [v2.29.0](https://github.com/Shopkeepers/Language-Files/blob/v2.29.0/CONTRIBUTORS.md)
+
+* zh-CN: handy
+* ru: AllF1RE
+* sk: takatalvi
+* uk: nokirae
+
 ## [v2.28.0](https://github.com/Shopkeepers/Language-Files/blob/v2.28.0/CONTRIBUTORS.md)
 
 * zh-CN: handy
