@@ -102,7 +102,7 @@ button-baby-lore:
 - "дитячим та дорослим варіантом"
 button-sitting: "&aПеремкнути позу сидіння"
 button-sitting-lore:
-- "Переминня пози"
+- "Перемикання пози"
 - "сидіння моба"
 button-cat-variant: "&aОбрати варіант кота"
 button-cat-variant-lore:
@@ -136,7 +136,7 @@ button-horse-armor-lore:
 - "коняки"
 button-llama-variant: "&aОбрати варіант лами"
 button-llama-variant-lore:
-- "Зміна вигляду коняки"
+- "Зміна вигляду лами"
 button-llama-carpet-color: "&aКолір килиму лами"
 button-llama-carpet-color-lore:
 - "Зміна кольору"
@@ -224,7 +224,7 @@ button-axolotl-variant-lore:
 - "Зміна вигляду аксолотля"
 button-glow-squid-dark: "&aПеремкнути сяяння"
 button-glow-squid-dark-lore:
-- "Перемикання сяяння спута"
+- "Перемикання сяяння спрута"
 - "увімкнення і вимкнення"
 button-goat-screaming: "&aПеремкнути крик кози"
 button-goat-screaming-lore:
@@ -303,7 +303,7 @@ button-nautilus-armor-lore:
 - "навтилуса"
 button-zombie-nautilus-variant: "&aОбрати варіант"
 button-zombie-nautilus-variant-lore:
-- "Зміна  вигляду"
+- "Зміна вигляду"
 - "зомбі навтилуса."
 button-end-crystal-bottom-slab: "&aОбрати нижню плиту"
 button-end-crystal-bottom-slab-lore:
@@ -427,12 +427,12 @@ confirmation-ui-remove-shop-container-lore:
 admin-sign-shop-line1: "&2[КРАМНИЦЯ]"
 admin-sign-shop-line2: "&7{shopName}"
 admin-sign-shop-line3: ""
-admin-sign-shop-line4: "&eЛКМ!"
+admin-sign-shop-line4: "&eПКМ!"
 
 player-sign-shop-line1: "&2[КРАМНИЦЯ]"
 player-sign-shop-line2: "&7{shopName}"
 player-sign-shop-line3: "&7{owner}"
-player-sign-shop-line4: "&eЛКМ!"
+player-sign-shop-line4: "&eПКМ!"
 
 for-hire-title: "Для оренди"
 button-hire: "&aОренда"
@@ -455,7 +455,7 @@ cannot-spawn: "&7Крамар не може з’явитися тут."
 
 container-selected: "&aКонтейнер обрано! ПКМ на блок для розміщення вашого крамаря."
 unsupported-container: "&7Цей тип контейнера не може бути використаним для крамниці."
-must-select-container: "&7Вам потібен ПКМ на контейнер перед розміщенням вашого крамаря."
+must-select-container: "&7Вам потрібен ПКМ на контейнер перед розміщенням вашого крамаря."
 must-target-container: "&7Вам слід дивитися на контейнер для розміщення цього типу крамниці."
 invalid-container: "&7Обраний блок не є допустимим контейнером!"
 container-too-far-away: "&7Контейнер крамаря занадто далеко!"
@@ -486,7 +486,7 @@ target-shop-is-no-player-shop: "&7Обраний крамар не є крама
 unused-container: "&7Жоден крамар не використовує цей контейнер."
 missing-access-level: "&7У вас немає необхідного рівня доступу!"
 owner-set: "&aНовий власник тепер &e{owner}"
-shop-received: "&aТепер ви є власником крамниці &e{shopName} &r&aза координатами &e({location})&a."
+shop-received: "&aТепер ви є власником крамниці &e{shopName}&r&aза координатами &e({location})&a."
 shop-creation-items-given: "&aГравець &e{player}&a отримав &e{amount}&a предмет(ів) створення крамниці!"
 shop-creation-items-received: "&aВи отримали &e{amount}&a предмет(ів) створення крамниці!"
 unknown-currency: "&cНевідома валюта: '&e{currency}&c'"
@@ -571,7 +571,7 @@ shop-setup-desc-book: |-
   &e  Покладіть у контейнер написані та записні книги, далі
   &e  натисніть Крастися + ПКМ на крамницю для налаштування цін.
 shop-setup-desc-admin-regular: |-
-  &e  натисніть Крастися + ПКМ на крамницю для зміни торгів.
+  &e  Натисніть Крастися + ПКМ на крамницю для зміни торгів.
 
 trade-setup-desc-header: '&6{shopType}'
 trade-setup-desc-admin-regular:
@@ -720,7 +720,7 @@ villager-editor-description-header: "&6Редактор селянина"
 villager-editor-description:
 - 'Верхній ряд: Отримувані предмети'
 - 'Нижні ряди: Предмети ціни'
-- 'Відредаговані торти мають нескінченні'
+- 'Відредаговані торги мають нескінченні'
 - 'використання та відсутність нагород досвіду.'
 
 villager-editor-information-header: "&6Деталі"
@@ -771,17 +771,17 @@ teleport-success: "&aГравця '&e{player}&a' телепортовано до
 list-admin-shops-header: "&9Наразі є &e{shopsCount} &9адміністративних крамниць: &e(Сторінка {page} з {maxPage})"
 list-all-shops-header: "&9Наразі є &e{shopsCount} &9крамниць загалом: &e(Сторінка {page} з {maxPage})"
 list-player-shops-header: "&9Гравець '&e{player}&9' має &e{shopsCount} &9крамниць: &e(Сторінка {page} з {maxPage})"
-list-shops-entry: "  &e{shopId}) &7{shopName} &r&8за координатами &7({location})&8, тип: &7{shopType}&8, об’єкт: &7{objectType}{expiration}"
+list-shops-entry: "  &e{shopId}) &7{shopName}&r&8за координатами &7({location})&8, тип: &7{shopType}&8, об’єкт: &7{objectType}{expiration}"
 list-shops-entry-expiration: "&8, термін дії: {timeLeft}"
 
 list-expiring-shops-header: "&9Гравець '&e{player}&9' має &e{shopsCount} &9крамниць, термін дії яких незабаром закінчується:"
 no-expiring-shops: "&9Гравець '&e{player}&9' не має крамниць, термін дії яких незабаром закінчується."
 
 shop-expiration-notification-header: "&eТермін дії деяких ваших крамниць незабаром закінчиться:"
-shop-expiration-notification-entry: "  &e{shopId}) &7{shopName} &r&8за координатами &7({location})&8, дійсно протягом {timeLeft}"
+shop-expiration-notification-entry: "  &e{shopId}) &7{shopName}&r&8за координатами &7({location})&8, дійсно протягом {timeLeft}"
 shop-expiration-notification-more: "  &7Та &e{count}&7 крамниця(-і)."
 shop-expiration-notification-hint: "&7Використовуйте &e/shopkeeper expiration&7 для переліку ваших крамниць, термін дії яких закінчується."
-shop-expired: "&7У вашої крамниці {shopName} &7за координатами &7({location})&7 закінчився термін дії!"
+shop-expired: "&7У вашої крамниці {shopName}&7за координатами &7({location})&7 закінчився термін дії!"
 shop-expiration-info: "&7Термін дії цієї крамниці закінчиться через {timeLeft}&7."
 
 shop-removed: "&aКрамаря було видалено."
